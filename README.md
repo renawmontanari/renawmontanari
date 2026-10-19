@@ -78,6 +78,44 @@ Plataforma SaaS de link na bio para o mercado brasileiro: página personalizada,
 
 <br />
 
+## 🎫 Express Ticket - help desk SaaS, em produção
+
+<p align="center">
+  <a href="https://www.expressticket.com.br">
+    <img src="./assets/expressticket-home.png" alt="Express Ticket: help desk SaaS multi-tenant" width="100%" />
+  </a>
+</p>
+
+Help desk em português, com preço em reais, para pequenas e médias empresas que atendem por chamado: Kanban, SLA, portal white-label para o cliente final, automações e relatórios. Cada empresa tem um ambiente isolado e é cobrada por assinatura. Desenvolvido solo, **do zero à produção**.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>🏢 Multi-tenant</strong><br />
+      <sub>Empresa sempre vinda da sessão e falha fechada: sem vazamento de dado entre contas.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>⚙️ Automações</strong><br />
+      <sub>Gatilhos por evento, SLA e agendamento, com ações que vão de resposta automática a webhook assinado.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>💳 Billing</strong><br />
+      <sub>4 planos com Stripe, cartão e boleto, licenças avulsas, carência e modo somente leitura.</sub>
+    </td>
+  </tr>
+</table>
+
+`Next.js 16` · `TypeScript` · `Prisma` · `PostgreSQL` · `NextAuth.js` · `Stripe` · `Resend` · `Vitest` · **1.184 testes**
+
+<p>
+  <a href="https://www.expressticket.com.br"><img src="https://img.shields.io/badge/Ver%20o%20produto-E8563A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver o produto" /></a>
+  <a href="https://github.com/renawmontanari/expressticket-case-study"><img src="https://img.shields.io/badge/Estudo%20de%20caso-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Ler o estudo de caso" /></a>
+</p>
+
+<sub>O estudo de caso cobre isolamento entre empresas, fluxo do chamado, os desafios de cobrança e o que aprendi.</sub>
+
+<br />
+
 ## 🧩 O que eu construo
 
 <table>
