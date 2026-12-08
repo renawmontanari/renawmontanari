@@ -116,6 +116,49 @@ Help desk em português, com preço em reais, para pequenas e médias empresas q
 
 <br />
 
+## 💰 Finoris - app mobile de finanças pessoais, em produção
+
+<p align="center">
+  <a href="https://github.com/renawmontanari/finoris-releases">
+    <img src="./assets/finoris-home-v2.png" alt="Finoris: tela inicial" width="23%" />
+    <img src="./assets/finoris-transactions.png" alt="Finoris: transações" width="23%" />
+    <img src="./assets/finoris-goals.png" alt="Finoris: metas" width="23%" />
+    <img src="./assets/finoris-auto.png" alt="Finoris: módulo Auto" width="23%" />
+  </a>
+</p>
+
+<p align="center"><sub>Os dados exibidos nas capturas de tela são fictícios.</sub></p>
+
+App Android de finanças pessoais em português, para quem quer saber para onde vai o próprio dinheiro **sem entregar a senha do banco**. O usuário lança receitas e despesas e o app organiza em carteiras, categorias, metas, orçamento mensal, relatórios e insights. Inclui um módulo para quem tem carro: abastecimentos, consumo e manutenções. Gratuito, distribuído como APK. Desenvolvido solo, **do zero à produção**.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>📱 App + API num projeto só</strong><br />
+      <sub>Expo com API Routes servindo um app Hono: telas e backend sobem juntos, com atualizações pelo ar.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>🔐 Conta e privacidade</strong><br />
+      <sub>Login com Google, 2FA por TOTP, trava por biometria, exportação e exclusão da conta pelo próprio app.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>🧮 Dinheiro sem erro silencioso</strong><br />
+      <sub>Valores em centavos inteiros, com a aritmética isolada e coberta por testes validados por mutação.</sub>
+    </td>
+  </tr>
+</table>
+
+`Expo SDK 57` · `React Native` · `TypeScript` · `Hono` · `Drizzle` · `PostgreSQL (Neon)` · `Better Auth` · `Jest` · **102 testes**
+
+<p>
+  <a href="https://github.com/renawmontanari/finoris-releases/releases/latest/download/finoris.apk"><img src="https://img.shields.io/badge/Baixar%20o%20APK-E8563A?style=for-the-badge&logo=android&logoColor=white" alt="Baixar o APK" /></a>
+  <a href="https://github.com/renawmontanari/finoris-releases"><img src="https://img.shields.io/badge/Estudo%20de%20caso-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Ler o estudo de caso" /></a>
+</p>
+
+<sub>O estudo de caso cobre a arquitetura app + API, dinheiro sem erro silencioso, distribuição fora da loja e o que aprendi.</sub>
+
+<br />
+
 ## 🧩 O que eu construo
 
 <table>
