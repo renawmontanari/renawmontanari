@@ -151,7 +151,7 @@ App Android de finanças pessoais em português, para quem quer saber para onde 
 `Expo SDK 57` · `React Native` · `TypeScript` · `Hono` · `Drizzle` · `PostgreSQL (Neon)` · `Better Auth` · `Jest` · **102 testes**
 
 <p>
-  <a href="https://github.com/renawmontanari/finoris-releases/releases/latest/download/finoris.apk"><img src="https://img.shields.io/badge/Baixar%20o%20APK-E8563A?logo=android&logoColor=white&style=for-the-badge" alt="Baixar o APK" /></a>
+  <a href="https://github.com/renawmontanari/finoris-releases/releases/latest/download/finoris.apk"><img src="https://img.shields.io/badge/Baixar%20o%20APK-E8563A?style=for-the-badge" alt="Baixar o APK" /></a>
   <a href="https://github.com/renawmontanari/finoris-releases"><img src="https://img.shields.io/badge/Estudo%20de%20caso-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Ler o estudo de caso" /></a>
 </p>
 
