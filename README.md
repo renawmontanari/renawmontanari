@@ -151,7 +151,7 @@ App Android de finanças pessoais em português, para quem quer saber para onde 
 `Expo SDK 57` · `React Native` · `TypeScript` · `Hono` · `Drizzle` · `PostgreSQL (Neon)` · `Better Auth` · `Jest` · **102 testes**
 
 <p>
-  <a href="https://finorisapp.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Ver%20o%20projeto-E8563A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver o projeto" /></a>
+  <a href="https://finorisapp.vercel.app" target="_blank"><img src="./assets/badge-finoris-ver-projeto.svg" alt="Ver o projeto" height="28" /></a>
   <a href="https://github.com/renawmontanari/finoris-releases"><img src="https://img.shields.io/badge/Estudo%20de%20caso-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Ler o estudo de caso" /></a>
 </p>
 
